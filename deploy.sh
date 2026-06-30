@@ -19,7 +19,7 @@ APP_NAME="My POS"                       # display name
 DOMAIN="yourdomain.com"                  # primary domain (DNS A-record must point here)
 DOMAIN_WWW="www.yourdomain.com"          # www alias ("" to disable)
 APP_DIR="/var/www/pos"                   # deploy path / web root parent
-REPO_URL="https://github.com/ManjuNathBasker/al-pos.git"   # git URL to clone; leave "" if code already in APP_DIR
+REPO_URL="https://github.com/vinodrajen/al-pos.git"   # git URL to clone; leave "" if code already in APP_DIR
 
 DB_NAME="pos"
 DB_USER="pos_user"
